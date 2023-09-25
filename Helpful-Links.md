@@ -5,7 +5,7 @@
 
 # Docs
 - [React Docs](https://react.dev/learn)
-- [React with Typescript CheatSheet/Help] (https://react-typescript-cheatsheet.netlify.app/docs/basic/getting-started/basic_type_example)
+- [React with Typescript CheatSheet](https://react-typescript-cheatsheet.netlify.app/docs/basic/getting-started/basic_type_example)
 - [Antd Components](https://ant.design/components/overview/)
 
 
