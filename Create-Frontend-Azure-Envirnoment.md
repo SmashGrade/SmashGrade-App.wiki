@@ -29,7 +29,18 @@ Navigate to: **Resource groups > rg-SmashGrade > + Create**
 
 ![image](https://github.com/SmashGrade/SmashGrade-App/assets/54718339/92c19773-755d-464f-863b-8f9c2c18badd)
 
-# Artifacts created by Azure
+# Short Overview
+
+## Overview Page
+On the Overview section you have all the important stuff like the URL for the web page itself or the GitHub Action URL.
+![image](https://github.com/SmashGrade/SmashGrade-App/assets/54718339/1f8ffc68-02d5-498e-bd61-8d15bcab86f7)
+
+## Define a password
+This will result in a password prompt each time you open the page
+![image](https://github.com/SmashGrade/SmashGrade-App/assets/54718339/deca35f3-15ea-4858-8f54-77381259ba04)
+
+
+## Artifacts created by Azure in GitHub
 
 GitHub Action
 ![image](https://github.com/SmashGrade/SmashGrade-App/assets/54718339/fe0aa9c6-9abf-4bfa-ade0-aed4b7414c9b)
