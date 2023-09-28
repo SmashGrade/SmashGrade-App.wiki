@@ -1,0 +1,41 @@
+# Setup Prerequisites
+* Microsoft Entra Tenant
+* Microsoft Entra Subscription
+
+# Install Azure PowerShell Module
+```PowerShell
+Install-Module -Name Az -Repository PSGallery -Force
+```
+
+# Create Resource Group
+```Powershell
+New-AzResourceGroup -Name rg-SmashGrade -Location switzerlandNorth
+```
+
+# Create a Static Web App (Later we will be able to deploy a template)
+Navigate to: **Resource groups > rg-SmashGrade > + Create**
+![image](https://github.com/SmashGrade/SmashGrade-App/assets/54718339/168a6c9b-85f2-4e01-86a1-f248b1867356)
+
+1. Select your Subscription
+2. Your created Resource Group
+3. define a name (starting with stapp-* according to the best practices https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-abbreviations)
+4. select Azure Staging Region
+5. Sign in to GitHub an request access token for SmashGrade GitHub Repo
+6. Select the Organization, Repo and Branch
+7. Build Presents -> React
+8. App location `/`
+9. Api location: (default)
+10. Output location: 'dist'
+
+![image](https://github.com/SmashGrade/SmashGrade-App/assets/54718339/92c19773-755d-464f-863b-8f9c2c18badd)
+
+# Artifacts created by Azure
+
+GitHub Action
+![image](https://github.com/SmashGrade/SmashGrade-App/assets/54718339/fe0aa9c6-9abf-4bfa-ade0-aed4b7414c9b)
+
+Secrets for GitHub Actions
+![image](https://github.com/SmashGrade/SmashGrade-App/assets/54718339/0d6cd5ed-9795-46ae-8662-c636c575e784)
+
+Workflow File:
+![image](https://github.com/SmashGrade/SmashGrade-App/assets/54718339/17be9ed6-b374-4185-981d-81f113c90e94)
