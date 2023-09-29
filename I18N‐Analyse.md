@@ -16,5 +16,8 @@ Basierend auf diesem Vergleich und der Anzahl Downloads entschied ich mich dazu 
 ## Entscheid (***noch WIP***)
 Ich empfehle die Verwendung von `react-intl` da die mitgelieferte Funktionalität für unser Projekt ausreichend ist und die Bundle Size vergleichsweise kleiner ist.
 
-## Verwendung
-TODO
+## Verwendung (***noch WIP***)
+Um Übersetzungen zu entnehmen kann
+`npm extract -- 'src/**/*.ts*' --ignore='**/*.d.ts' --id-interpolation-pattern '[sha512:
+contenthash:base64:6]' --out-file src/i18n/lang/<lang>.json` ausgeführt werden.
+Um Übersetzungen zu kompilieren kann `npm run compile -- src/i18n/lang/<lang>.json --ast --out-file src/i18n/compiled-lang/<lang>.json` ausgeführt werden.
