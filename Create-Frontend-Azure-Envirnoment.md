@@ -8,6 +8,10 @@ Install-Module -Name Az -Repository PSGallery -Force
 ```
 
 # Create Resource Group
+```PowerShell
+Connect-AzAccount
+```
+
 ```Powershell
 New-AzResourceGroup -Name rg-SmashGrade -Location switzerlandNorth
 ```
