@@ -3,7 +3,7 @@
 
 
 
-## global SCSS
+## Global SCSS
 ```PowerShell
 body {
   font-family: 'Roboto', sans-serif;
