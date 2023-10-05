@@ -31,7 +31,6 @@ body {
                 },
             }}
         >
-            <App />
         </ConfigProvider>
 ```
 
