@@ -3,14 +3,14 @@
 | Farbvariable   | Hex-Wert  | Farbdarstellung  |
 | -------------- | --------- | ---------------- |
 | Primary        | `#C6264E` | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/ddbcb3b3-c340-452d-8ae4-6693387d99ce) |
-| On Primary     | `#FFFFFF` |
-| Secondary      | `#95223F` |
-| On Secondary   | `#FFFFFF` |
-| Background     | `#E4E4E4` |
-| On Background  | `#3D3D3C` |
-| Neutral 300    | `#f2f2f2` |
-| Neutral 200    | `#f9f9f9` |
-| Neutral 100    | `#FFFFFF` |
+| On Primary     | `#FFFFFF` | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/7f50f8e0-c9fb-4788-962a-793fd0a4e51f) |
+| Secondary      | `#95223F` | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/734692b9-2616-410d-ae56-168f9e5c0493) |
+| On Secondary   | `#FFFFFF` | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/7f50f8e0-c9fb-4788-962a-793fd0a4e51f) |
+| Background     | `#E4E4E4` | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/6fc89fe4-2034-42f7-b2de-1a16e30b0ae8) |
+| On Background  | `#3D3D3C` | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/eec414f1-4694-4171-ae6a-1f90a175fcbd) |
+| Neutral 300    | `#f2f2f2` | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/02906960-c6e0-4c08-824c-56eb154426f9) |
+| Neutral 200    | `#f9f9f9` | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/edf2832c-1ff4-4fe9-8a86-204fea828901) |
+| Neutral 100    | `#FFFFFF` | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/7f50f8e0-c9fb-4788-962a-793fd0a4e51f) |
 
 
 
