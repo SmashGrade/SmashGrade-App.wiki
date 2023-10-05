@@ -8,7 +8,7 @@ body {
 ## ConfigProvider
 
 ```PowerShell
-<ConfigProvider
+        <ConfigProvider
             theme={{
                 components: {
                     Collapse: {
@@ -31,6 +31,7 @@ body {
                 },
             }}
         >
+            <App />
         </ConfigProvider>
 ```
 
