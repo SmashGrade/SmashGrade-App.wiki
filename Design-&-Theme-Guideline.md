@@ -12,6 +12,7 @@
 | Neutral 200    | `#f9f9f9` | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/edf2832c-1ff4-4fe9-8a86-204fea828901) |
 | Neutral 100    | `#FFFFFF` | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/7f50f8e0-c9fb-4788-962a-793fd0a4e51f) |
 
+![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/8773f9bb-3f4c-4a55-aa32-8a8be5777a1a)
 
 
 
