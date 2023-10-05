@@ -12,7 +12,7 @@
 | Neutral 200    | `#f9f9f9` | 
 
 
-
+| primary & secondary   | background & neutrals  |
 | -------------- | --------- | 
 | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/bf426044-e1c6-4909-8628-fb6f69de734f)| ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/8773f9bb-3f4c-4a55-aa32-8a8be5777a1a) | 
 
