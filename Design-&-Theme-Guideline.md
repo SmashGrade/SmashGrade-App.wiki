@@ -1,8 +1,8 @@
 ## Farbschema
 
-| Farbvariable   | Hex-Wert  |
-| -------------- | --------- |
-| Primary        | `#C6264E` |
+| Farbvariable   | Hex-Wert  | Farbdarstellung  |
+| -------------- | --------- | ---------------- |
+| Primary        | `#C6264E` | ![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/f8e10e77-4d2b-4e94-942b-d880f3464a82) |
 | On Primary     | `#FFFFFF` |
 | Secondary      | `#95223F` |
 | On Secondary   | `#FFFFFF` |
