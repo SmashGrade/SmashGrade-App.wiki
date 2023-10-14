@@ -7,7 +7,9 @@ body {
 
 ## Colors Module SCSS
 
-inspiriert von: https://medium.com/@UReyesMeUp/using-sass-variables-in-your-react-components-e3813a6cc81e
+Inspiriert von: [Using SASS variables in your React components](https://medium.com/@UReyesMeUp/using-sass-variables-in-your-react-components-e3813a6cc81e)
+
+
 
 ```PowerShell
 $colorPrimary: #C6264E;
