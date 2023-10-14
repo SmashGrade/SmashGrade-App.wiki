@@ -88,4 +88,6 @@ import styles from './SelectWithTitle.module.scss';
 </div>
 ```
 
+- Beim Definieren der SCSS-Elemente verwende immer **camelCase**. Das erleichtert den Zugriff über das styles-Objekt in React. Zum Beispiel:
+
 Durch diese Vorgehensweise werden Styles auf die jeweilige Komponente beschränkt, was Namenskonflikte vermeidet.
