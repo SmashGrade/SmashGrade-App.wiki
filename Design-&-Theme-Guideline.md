@@ -69,19 +69,23 @@ body {
 
 
 
-## Styles SCSS
-Wenn du mit Styles in React-Komponenten arbeitest, stelle sicher, dass du sie mit der folgenden Syntax importierst:
+## SCSS Styles in React-Komponenten
 
+![image](https://github.com/SmashGrade/SmashGrade-App/assets/111414152/9a37f656-4849-4d49-b01a-387b9368c444)
+
+Hier siehst du die Struktur einer typischen React-Komponente in unserem Projekt. Für den richtigen Import und Nutzung der Styles beachte folgende Punkte:
+- Die SCSS-Dateien sollten `.module.scss` im Namen haben (z.B., `SelectWithTitle.module.scss`). Nur so funktioniert das Autocomplete korrekt und aktiviert den lokalen Gültigkeitsbereich für CSS-Klassennamen.
+
+- Importiere die Styles mit folgender Syntax:
 ```javascript
 import styles from './SelectWithTitle.module.scss';
 ```
 
-Achte darauf, dass deine SCSS-Dateien einen .module in ihrem Namen haben (z.B., SelectWithTitle.module.scss), um den lokalen Gültigkeitsbereich für CSS-Klassennamen zu aktivieren. Um auf SCSS-Elemente zuzugreifen, verwende das styles-Objekt, so wie hier gezeigt:
-
+- Um auf SCSS-Elemente zuzugreifen, verwende das styles-Objekt:
 ```javascript
 <div className={styles.selectWithTitleContainer}>
   {/* Hier dein Inhalt */}
 </div>
 ```
 
-Dieser Ansatz hält deine Styles auf die Komponente beschränkt und hilft, Namenskonflikte zu vermeiden.
+Durch diese Vorgehensweise werden Styles auf die jeweilige Komponente beschränkt, was Namenskonflikte vermeidet.
