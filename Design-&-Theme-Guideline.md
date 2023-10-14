@@ -34,6 +34,10 @@ $colorLinkActive: #95223F;
 ## ConfigProvider
 
 ```PowerShell
+
+import colors from './colors.module.scss';
+...
+...
         <ConfigProvider
             theme={{
                 components: {
