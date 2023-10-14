@@ -5,6 +5,21 @@ body {
 }
 ```
 
+## Colors SCSS
+```PowerShell
+:root {
+  --header-bg: #C6264E;
+  --color-text-heading: #FFFFFF;
+  --color-primary: #C6264E;
+  --color-bg-container: #FFFFFF;
+  --font-family: 'Roboto';
+  --color-link: #C6264E;
+  --color-link-hover: #3D3D3C;
+  --color-link-active: #95223F;
+}
+```
+
+
 ## ConfigProvider
 
 ```PowerShell
@@ -12,22 +27,22 @@ body {
             theme={{
                 components: {
                     Collapse: {
-                        headerBg: '#C6264E',
-                        colorTextHeading: '#FFFFFF',
+                        headerBg: 'var(--header-bg)',
+                        colorTextHeading: 'var(--color-text-heading)',
                     },
                     Table: {
-                        headerBg: '#C6264E',
-                        colorTextHeading: '#FFFFFF',
+                        headerBg: 'var(--header-bg)',
+                        colorTextHeading: 'var(--color-text-heading)',
                     },
                 },
                 token: {
-                    colorPrimary: '#C6264E',
+                    colorPrimary: 'var(--color-primary)',
                     borderRadius: 12,
-                    colorBgContainer: '#FFFFFF',
-                    fontFamily: 'Roboto',
-                    colorLink: '#C6264E',
-                    colorLinkHover: '#3D3D3C',
-                    colorLinkActive: '#95223F',
+                    colorBgContainer: 'var(--color-bg-container)',
+                    fontFamily: 'var(--font-family)',
+                    colorLink: 'var(--color-link)',
+                    colorLinkHover: 'var(--color-link-hover)',
+                    colorLinkActive: 'var(--color-link-active)',
                 },
             }}
         >
