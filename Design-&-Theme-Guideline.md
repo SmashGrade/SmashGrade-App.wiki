@@ -46,7 +46,8 @@ body {
             }}
         >
         </ConfigProvider>
-```
+``` 
+
 
 ## Farbschema
 
@@ -68,3 +69,19 @@ body {
 
 
 
+## Styles SCSS
+Wenn du mit Styles in React-Komponenten arbeitest, stelle sicher, dass du sie mit der folgenden Syntax importierst:
+
+```javascript
+import styles from './SelectWithTitle.module.scss';
+```
+
+Achte darauf, dass deine SCSS-Dateien einen .module in ihrem Namen haben (z.B., SelectWithTitle.module.scss), um den lokalen Gültigkeitsbereich für CSS-Klassennamen zu aktivieren. Um auf SCSS-Elemente zuzugreifen, verwende das styles-Objekt, so wie hier gezeigt:
+
+```javascript
+<div className={styles.selectWithTitleContainer}>
+  {/* Hier dein Inhalt */}
+</div>
+```
+
+Dieser Ansatz hält deine Styles auf die Komponente beschränkt und hilft, Namenskonflikte zu vermeiden.
