@@ -5,17 +5,27 @@ body {
 }
 ```
 
-## Colors SCSS
+## Colors Module SCSS
+
+inspiriert von: https://medium.com/@UReyesMeUp/using-sass-variables-in-your-react-components-e3813a6cc81e
+
 ```PowerShell
-:root {
-  --headerBg: #C6264E;
-  --colorTextHeading: #FFFFFF;
-  --colorPrimary: #C6264E;
-  --colorBgContainer: #FFFFFF;
-  --colorLink: #C6264E;
-  --colorLinkHover: #3D3D3C;
-  --colorLinkActive: #95223F;
+$colorPrimary: #C6264E;
+$colorTextHeading: #FFFFFF;
+$colorBgContainer: #FFFFFF;
+$colorLink: #C6264E;
+$colorLinkHover: #3D3D3C;
+$colorLinkActive: #95223F;
+
+:export {
+  colorPrimary: $colorPrimary;
+  colorTextHeading: $colorTextHeading;
+  colorBgContainer: $colorBgContainer;
+  colorLink: $colorLink;
+  colorLinkHover: $colorLinkHover;
+  colorLinkActive: $colorLinkActive;
 }
+
 ```
 
 
@@ -26,25 +36,26 @@ body {
             theme={{
                 components: {
                     Collapse: {
-                        headerBg: 'var(--headerBg)',
-                        colorTextHeading: 'var(--colorTextHeading)',
+                        headerBg: colors.colorPrimary,
+                        colorTextHeading: colors.colorTextHeading,
                     },
                     Table: {
-                        headerBg: 'var(--headerBg)',
-                        colorTextHeading: 'var(--colorTextHeading)',
+                        headerBg: colors.colorPrimary,
+                        colorTextHeading: colors.colorTextHeading,
                     },
                 },
                 token: {
-                    colorPrimary: 'var(--colorPrimary)',
+                    colorPrimary: colors.colorPrimary,
                     borderRadius: 12,
-                    colorBgContainer: 'var(--colorBgContainer)',
+                    colorBgContainer: colors.colorBgContainer,
                     fontFamily: 'Roboto',
-                    colorLink: 'var(--colorLink)',
-                    colorLinkHover: 'var(--colorLinkHover)',
-                    colorLinkActive: 'var(--colorLinkActive)',
+                    colorLink: colors.colorLink,
+                    colorLinkHover: colors.colorLinkHover,
+                    colorLinkActive: colors.colorLinkActive,
                 },
             }}
         >
+            <App />
         </ConfigProvider>
 ``` 
 
