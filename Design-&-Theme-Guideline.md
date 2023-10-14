@@ -8,14 +8,13 @@ body {
 ## Colors SCSS
 ```PowerShell
 :root {
-  --header-bg: #C6264E;
-  --color-text-heading: #FFFFFF;
-  --color-primary: #C6264E;
-  --color-bg-container: #FFFFFF;
-  --font-family: 'Roboto';
-  --color-link: #C6264E;
-  --color-link-hover: #3D3D3C;
-  --color-link-active: #95223F;
+  --headerBg: #C6264E;
+  --colorTextHeading: #FFFFFF;
+  --colorPrimary: #C6264E;
+  --colorBgContainer: #FFFFFF;
+  --colorLink: #C6264E;
+  --colorLinkHover: #3D3D3C;
+  --colorLinkActive: #95223F;
 }
 ```
 
@@ -27,22 +26,22 @@ body {
             theme={{
                 components: {
                     Collapse: {
-                        headerBg: 'var(--header-bg)',
-                        colorTextHeading: 'var(--color-text-heading)',
+                        headerBg: 'var(--headerBg)',
+                        colorTextHeading: 'var(--colorTextHeading)',
                     },
                     Table: {
-                        headerBg: 'var(--header-bg)',
-                        colorTextHeading: 'var(--color-text-heading)',
+                        headerBg: 'var(--headerBg)',
+                        colorTextHeading: 'var(--colorTextHeading)',
                     },
                 },
                 token: {
-                    colorPrimary: 'var(--color-primary)',
+                    colorPrimary: 'var(--colorPrimary)',
                     borderRadius: 12,
-                    colorBgContainer: 'var(--color-bg-container)',
-                    fontFamily: 'var(--font-family)',
-                    colorLink: 'var(--color-link)',
-                    colorLinkHover: 'var(--color-link-hover)',
-                    colorLinkActive: 'var(--color-link-active)',
+                    colorBgContainer: 'var(--colorBgContainer)',
+                    fontFamily: 'Roboto',
+                    colorLink: 'var(--colorLink)',
+                    colorLinkHover: 'var(--colorLinkHover)',
+                    colorLinkActive: 'var(--colorLinkActive)',
                 },
             }}
         >
