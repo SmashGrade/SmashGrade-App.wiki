@@ -17,9 +17,9 @@ Basierend auf diesem Vergleich und der Anzahl Downloads entschied ich mich dazu 
 Ich empfehle die Verwendung von `react-intl` da die mitgelieferte Funktionalität für unser Projekt Out-of-the-Box ausreichend ist und die Bundle Size vergleichsweise kleiner ist.
 
 ## Verwendung
-Unter [FormatJS Components](https://formatjs.io/docs/react-intl/components) und [FormatJS Imperative API](https://formatjs.io/docs/react-intl/api) sind die wichtigsten Komponenten und Funktionen beschrieben.
+Unter [FormatJS Components](https://formatjs.io/docs/react-intl/components) und [FormatJS Imperative API](https://formatjs.io/docs/react-intl/api) sind die wichtigsten Komponenten und Funktionen beschrieben.  
 Übersetzungen extracten:  
 `npm extract -- 'src/**/*.ts*' --ignore='**/*.d.ts' --id-interpolation-pattern '[sha512:
-contenthash:base64:6]' --out-file src/i18n/lang/<lang>.json`
+contenthash:base64:6]' --out-file src/i18n/lang/<lang>.json`  
 Übersetzungen kompilieren:  
 `npm run compile -- src/i18n/lang/<lang>.json --ast --out-file src/i18n/compiled-lang/<lang>.json`
