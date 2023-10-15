@@ -13,10 +13,11 @@ Unter diesem [Link](https://npmtrends.com/@lingui/react-vs-react-i18next-vs-reac
 
 Basierend auf diesem Vergleich und der Anzahl Downloads entschied ich mich dazu `react-i18next` und `react-intl` genauer zu analysieren.
 
-## Entscheid (***noch WIP***)
+## Entscheid
 Ich empfehle die Verwendung von `react-intl` da die mitgelieferte Funktionalität für unser Projekt Out-of-the-Box ausreichend ist und die Bundle Size vergleichsweise kleiner ist.
 
 ## Verwendung
+Unter [FormatJS Components](https://formatjs.io/docs/react-intl/components) und [FormatJS Imperative API](https://formatjs.io/docs/react-intl/api) sind die wichtigsten Komponenten und Funktionen beschrieben.
 Übersetzungen extracten:  
 `npm extract -- 'src/**/*.ts*' --ignore='**/*.d.ts' --id-interpolation-pattern '[sha512:
 contenthash:base64:6]' --out-file src/i18n/lang/<lang>.json`
