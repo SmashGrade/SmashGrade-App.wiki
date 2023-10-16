@@ -19,7 +19,14 @@ Ich empfehle die Verwendung von `react-intl` da die mitgelieferte Funktionalitä
 ## Verwendung
 Unter [FormatJS Components](https://formatjs.io/docs/react-intl/components) und [FormatJS Imperative API](https://formatjs.io/docs/react-intl/api) sind die wichtigsten Komponenten und Funktionen beschrieben.  
 Übersetzungen extracten:  
-`npm extract -- 'src/**/*.ts*' --ignore='**/*.d.ts' --id-interpolation-pattern '[sha512:
-contenthash:base64:6]' --out-file src/i18n/lang/<lang>.json`  
+```shell
+npm run extract-de # extract German messages
+npm run extract-en # extract English messages
+npm run extract-fr # extract French messages
+```
 Übersetzungen kompilieren:  
-`npm run compile -- src/i18n/lang/<lang>.json --ast --out-file src/i18n/compiled-lang/<lang>.json`
+```shell
+npm run compile-de # compile German messages
+npm run compile-en # compile English messages
+npm run compile-fr # compile French messages
+```
