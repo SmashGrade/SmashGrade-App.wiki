@@ -4,24 +4,24 @@
 
 
 # Student
-/settings/modules
-/modules/{Grundstudium|Fachstudium|Schwerpunkt}
+/settings/modules<br />
+/modules/{Grundstudium|Fachstudium|Schwerpunkt}<br />
 /modules/{moduleId}/courses/{courseId}
 
 # Dozent
-/modules/{year}
-/modules/{moduleId}/courses/{courseId}
-/courses/{courseId}/students
+/modules/{year}<br />
+/modules/{moduleId}/courses/{courseId} <br />
+/courses/{courseId}/students <br />
 /courses/{courseId}/students/add
 
 # Admin
-/curriculums
-/curriculums/add
-/curriculums/{curriculumId}/edit
-/modules
-/modules/add
-/modules/{moduleId}/edit
-/courses
-/courses/add
-/courses/{courseId}/edit
-/users
+/curriculums <br />
+/curriculums/add <br />
+/curriculums/{curriculumId}/edit <br />
+/modules <br />
+/modules/add <br />
+/modules/{moduleId}/edit <br />
+/courses <br />
+/courses/add <br />
+/courses/{courseId}/edit <br />
+/users <br />
