@@ -1,1 +1,0 @@
-Hier können Konzepte/Dokumentationen für das Frontend abgelegt werden
