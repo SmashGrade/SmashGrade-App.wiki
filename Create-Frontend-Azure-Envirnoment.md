@@ -54,3 +54,18 @@ Secrets for GitHub Actions
 
 Workflow File:
 ![image](https://github.com/SmashGrade/SmashGrade-App/assets/54718339/17be9ed6-b374-4185-981d-81f113c90e94)
+
+<hr>
+
+# Create Web App
+Create a new Web App:
+![image](https://github.com/SmashGrade/SmashGrade-App/assets/54718339/0722551d-eec5-4500-a743-7292ec10d576)
+
+Set Deployment settings:
+![image](https://github.com/SmashGrade/SmashGrade-App/assets/54718339/95a644bf-3660-4df2-bcb0-4f9d461b6415)
+
+Review + create
+
+Create the Git Actions as defined in the following Branch:
+https://github.com/SmashGrade/SmashGrade-App/tree/%2332-deploy-pr-to-azure-slot
+
