@@ -1,9 +1,8 @@
 # Allgemein
-/onboarding <br />
 /settings
 
-
 # Student
+/onboarding <br />
 /settings/modules<br />
 /modules/{Grundstudium|Fachstudium|Schwerpunkt}<br />
 /modules/{moduleId}/courses/{courseId}
@@ -11,6 +10,7 @@
 # Dozent
 /modules/{year}<br />
 /modules/{moduleId}/courses/{courseId} <br />
+/modules/{moduleId}/courses/{courseId}/test/{testid} <br />
 /courses/{courseId}/students <br />
 /courses/{courseId}/students/add
 
