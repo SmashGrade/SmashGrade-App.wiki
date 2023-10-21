@@ -17,7 +17,13 @@ Basierend auf diesem Vergleich und der Anzahl Downloads entschied ich mich dazu 
 Ich empfehle die Verwendung von `react-intl` da die mitgelieferte Funktionalität für unser Projekt Out-of-the-Box ausreichend ist und die Bundle Size vergleichsweise kleiner ist.
 
 ## Verwendung
-Unter [FormatJS Components](https://formatjs.io/docs/react-intl/components) und [FormatJS Imperative API](https://formatjs.io/docs/react-intl/api) sind die wichtigsten Komponenten und Funktionen beschrieben.  
+Unter [FormatJS Components](https://formatjs.io/docs/react-intl/components) und [FormatJS Imperative API](https://formatjs.io/docs/react-intl/api) sind die wichtigsten Komponenten und Funktionen beschrieben.
+Standardmässig falls möglich die Komponenten verwenden. Falls die Übersetzung nicht mit Komponenten realisiert werden kann, muss man die Funktion `useIntl()` verwenden.
+Innerhalb der Übersetzung müssen immer die folgenden drei Properties gesetzt werden:
+- `id`: Sollte im Kontext der Übersetzung vergeben werden
+- `defaultMessage`: Die Fallback Übersetzung, immer in Deutsch angeben
+- `description`: Eine ausführliche Beschreibung der Übersetzung in Deutsch
+
 Übersetzungen extracten:  
 ```shell
 npm run extract-de # extract German messages
