@@ -17,10 +17,10 @@
 # Admin
 /curriculums <br />
 /curriculums/add <br />
-/curriculums/{curriculumId}/edit <br />
+/curriculums/edit/{curriculumId} <br />
 /modules <br />
 /modules/add <br />
-/modules/{moduleId}/edit <br />
+/modules/edit/{moduleId} <br />
 /courses <br />
 /courses/add <br />
-/courses/{courseId}/edit <br />
+/courses/edit/{courseId} <br />
