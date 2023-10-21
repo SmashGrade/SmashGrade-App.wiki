@@ -24,4 +24,3 @@
 /courses <br />
 /courses/add <br />
 /courses/{courseId}/edit <br />
-/users <br />
