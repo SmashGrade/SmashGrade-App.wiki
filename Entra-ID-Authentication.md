@@ -4,7 +4,10 @@ https://github.com/microsoft/Federal-App-Innovation-Community/tree/main/topics/m
 # Define the user and application (replace with your values)
 
 Install-Module AzureAD
+```
 
+
+```PowerShell
 Connect-AzureAD
 $app_role_name = "Kurs Admin" # Dozent | Kurs Admin | Student
 $mail = "wanja.bachmann@hftm.ch"
