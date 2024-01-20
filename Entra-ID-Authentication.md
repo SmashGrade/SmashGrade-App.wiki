@@ -6,7 +6,7 @@ https://github.com/microsoft/Federal-App-Innovation-Community/tree/main/topics/m
 Install-Module AzureAD
 ```
 
-*$username Variable ausfüllen*
+==$username Variable ausfüllen==
 ```PowerShell
 # Vorname.Nachname
 $username = "wanja.bachmann" 
