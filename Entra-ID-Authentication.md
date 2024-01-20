@@ -6,24 +6,51 @@ https://github.com/microsoft/Federal-App-Innovation-Community/tree/main/topics/m
 Install-Module AzureAD
 ```
 
+*$username Variable ausfüllen*
 ```PowerShell
-Connect-AzureAD
-```
+# Vorname.Nachname
+$username = "wanja.bachmann" 
 
-```PowerShell
+# Prompt the user to select a role using a GridView
+# Define the Hashtable
+$tenantHashtable = @{
+    "Development" = "744b66c4-2df7-4756-905a-c1127799c955"
+    "Production" = "7a09aace-3641-41b0-993d-3729201228b3"
+}
+
+# Convert Hashtable key-value pairs to an array of custom objects
+$tenantHashtable = $tenantHashtable.GetEnumerator() | ForEach-Object {
+    [PSCustomObject]@{
+        RoleName = $_.Key
+        Description = $_.Value
+    }
+}
+
+$selectedTenant = $tenantHashtable | Out-GridView -Title "Select a Tenant" -PassThru
+Connect-AzureAD -TenantId $selectedTenant.Description
+
+
 # wanja.bachmann_hftm.ch#EXT#@wbachmann.onmicrosoft.com -> DEV | wanja.bachmann@hftm.ch -> Prod
-$mail = "wanja.bachmann_hftm.ch#EXT#@wbachmann.onmicrosoft.com" 
+
+
+if ($selectedTenant.RoleName -eq "Production"){
+    $mail = $username + "@hftm.ch"
+    $app_name = "transfer2023-smashgrade"
+}
+ if ($selectedTenant.RoleName -eq "Development"){
+    $mail = $username + "_hftm.ch#EXT#@wbachmann.onmicrosoft.com"
+    $app_name = "SmashGrade"
+}
 
 # Define available roles
 $availableRoles = @("Dozent", "Kursadministrator", "Fachbereichsleiter", "Student")
 
 # Prompt the user to select a role using a GridView
-$selectedRole = $availableRoles | Out-GridView -Title "Select a Role" -PassThru
+$app_role_name = $availableRoles | Out-GridView -Title "Select a Role" -PassThru
 
 # Check if the user made a selection
 if ($selectedRole) {
     Write-Host "Selected Role: $selectedRole"
-    $app_role_name = $selectedRole
 } else {
     Write-Host "No role selected. Defaulting to: $app_role_name"
 }
@@ -31,8 +58,6 @@ if ($selectedRole) {
 
 $user = Get-AzureADUser -ObjectId $mail
 $userdisplayname = (Get-AzureADUser -ObjectId $mail).displayname
-# "transfer2023-smashgrade" -> Prod | "SmashGrade" -> DEV
-$app_name = "SmashGrade" 
 $appRegistrationObjectId = (Get-AzureADApplication -Filter "DisplayName eq 'transfer2023-smashgrade'").ObjectId
 
 
@@ -86,4 +111,7 @@ foreach ($assignment in $appRoleAssignments) {
 
 # Display the results
 $results | Format-Table -AutoSize
+
+
+Disconnect-AzureAD
 ```
