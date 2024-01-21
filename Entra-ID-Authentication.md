@@ -48,13 +48,6 @@ $availableRoles = @("Dozent", "Kursadministrator", "Fachbereichsleiter", "Studen
 # Prompt the user to select a role using a GridView
 $app_role_name = $availableRoles | Out-GridView -Title "Select a Role" -PassThru
 
-# Check if the user made a selection
-if ($selectedRole) {
-    Write-Host "Selected Role: $selectedRole"
-} else {
-    Write-Host "No role selected. Defaulting to: $app_role_name"
-}
-
 
 $user = Get-AzureADUser -ObjectId $mail
 $userdisplayname = (Get-AzureADUser -ObjectId $mail).displayname
